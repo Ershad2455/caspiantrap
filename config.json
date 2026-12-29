@@ -1,0 +1,13 @@
+{
+  "hostname": "caspian-backup-01",
+  "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.5",
+  "kernel": "6.8.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC",
+  "motd": "Welcome to Ubuntu 24.04.1 LTS (GNU/Linux 6.8.0-48-generic x86_64)\n",
+  "accept_after": 3,
+  "max_connections_per_minute": 10,
+  "files": {
+    "backup.sh": "tar -czf /var/backups/www.tar.gz /var/www",
+    "credentials.bak": "backup:Kx7!mQ2vLp9",
+    "db_dump.sql": "-- MySQL dump 10.13  Distrib 8.0.39, for Linux (x86_64)"
+  }
+}
